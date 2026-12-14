@@ -1,0 +1,20 @@
+Welcome to the safari-tracker wiki!
+
+Tracker Mod: safari-tracker.jar
+Author - CaffeinatedXennial
+
+Summary
+----------------------------------------------
+The tracker is a simple mod that monitors server logging events for interactions and events that are defined for a variety of purposes. The primary intended target for this mod is to create a scoring system and tracker for a large modpack containing many custom mobs and plants using the Field Guide mod and integrating custom data packs to create missions and objectives for adventuring.
+
+Modes-
+Field Guide - All mobs + variants from included mods are scannable and collections/sets can be assigned.
+Session Mode - Group sessions can be scored separately from the overall server score.
+Mob Tagging - Based on data pack, applying proper named tags to mobs will score points
+
+Features (Implemented) -
+Journal that keeps track of missions
+Scoreboard for private or broadcast use
+Admin tools to manage points
+
+
